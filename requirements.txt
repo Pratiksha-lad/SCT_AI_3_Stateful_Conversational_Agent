@@ -1,0 +1,9 @@
+
+langgraph
+langchain-groq
+langchain-core
+chromadb
+sentence-transformers
+streamlit
+python-dotenv
+langgraph-checkpoint-sqlite
